@@ -4,10 +4,25 @@ __pycache__/
 
 # Environments
 .env
+.env.*
+!.env.example
+!.env.template
 .venv/
 venv/
 env/
 conda/
+
+# Secret material
+secrets/
+private/
+credentials/
+*.key
+*.pem
+*.token
+*.p12
+*.pfx
+id_rsa
+id_ed25519
 
 # Large ML/model files
 *.pt
@@ -29,9 +44,6 @@ outputs/
 # System files
 .DS_Store
 Thumbs.db
-
-# Secrets
-*.key
-*.pem
-*.token
-secrets.*
+.aws/
+.azure/
+.gcloud/
